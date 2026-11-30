@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "𝖻𝖾 𝗈𝗄𝖺𝗒👌 #HITGS #힛지스 #SEOJIN #IYOO",
+    "url": "https://www.youtube.com/watch?v=1IJd3qVY1iE",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-11-30",
+    "duration": "0:20",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "고3 수험생들을 잠금해제 🔓 #힛지스 #HITGS",
     "url": "https://www.youtube.com/watch?v=q3bIfyL8bIc",
     "year": "2026",
