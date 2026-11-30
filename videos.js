@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "고3 수험생들을 잠금해제 🔓 #힛지스 #HITGS",
+    "url": "https://www.youtube.com/watch?v=q3bIfyL8bIc",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-11-30",
+    "duration": "1:01",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "𝘀𝗺𝗮𝗿𝘁𝗲𝗿 𝗯𝗮𝗯𝘆, 𝘀𝗺𝗮𝗿𝘁𝗲𝗿₊✩ #HITGS #힛지스 #HYERIN #혜린",
     "url": "https://www.youtube.com/watch?v=YDLBQ1Noiyo",
     "year": "2026",
