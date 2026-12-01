@@ -7,9 +7,9 @@ const videos = [
     "member": "ALL",
     "channel": "HITGS (힛지스)",
     "date": "2026-12-01",
-    "duration": "",
+    "duration": "58:55",
     "type": "VIDEO",
-    "isLive": false
+    "isLive": true
   },
   {
     "title": "𝖻𝖾 𝗈𝗄𝖺𝗒👌 #HITGS #힛지스 #SEOJIN #IYOO",
