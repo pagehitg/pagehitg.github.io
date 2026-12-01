@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "떠코야끼 왔어~😎",
+    "url": "https://www.youtube.com/watch?v=woiNtJnIVrI",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-01",
+    "duration": "",
+    "type": "VIDEO",
+    "isLive": false
+  },
+  {
     "title": "𝖻𝖾 𝗈𝗄𝖺𝗒👌 #HITGS #힛지스 #SEOJIN #IYOO",
     "url": "https://www.youtube.com/watch?v=1IJd3qVY1iE",
     "year": "2026",
