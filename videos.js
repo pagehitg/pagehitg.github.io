@@ -1,5 +1,29 @@
 const videos = [
   {
+    "title": "안녕하세요 09즈 입니당~☁️🤍",
+    "url": "https://www.youtube.com/watch?v=fq6od0WyiZw",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-03",
+    "duration": "",
+    "type": "VIDEO",
+    "isLive": false
+  },
+  {
+    "title": "안녕하세요 09즈 입니당~☁️🤍",
+    "url": "https://www.youtube.com/watch?v=MjRaNFstXwk",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-03",
+    "duration": "32:29",
+    "type": "VIDEO",
+    "isLive": true
+  },
+  {
     "title": "[힛지스] 조혜린 체포하겠어",
     "url": "https://www.youtube.com/watch?v=9agioKyom6Y",
     "year": "2026",
