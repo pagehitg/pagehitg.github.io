@@ -3,7 +3,7 @@ const playlists = [
     "title": "응원법📢",
     "url": "https://www.youtube.com/playlist?list=PLSyU8MW_-p7w",
     "thumbnail": "https://i.ytimg.com/vi/Xru3ZC7owcg/hqdefault.jpg",
-    "videoCount": 11,
+    "videoCount": 10,
     "date": "2026-09-12"
   },
   {
