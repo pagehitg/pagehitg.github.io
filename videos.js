@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "[힛지스] 조혜린 체포하겠어",
+    "url": "https://www.youtube.com/watch?v=9agioKyom6Y",
+    "year": "2026",
+    "category": "FANTUBE",
+    "member": "ALL",
+    "channel": "혜린이좋아하겠습니다",
+    "channelAvatar": "https://yt3.ggpht.com/1-vyeShn5BL9mYNjl8UaO9N6v8bx2S5Eq2iioErCr_nrt4C8UjrpYrxcalxCrMCG1yJd8ArzCQ=s800-c-k-c0x00ffffff-no-rj",
+    "date": "2026-12-03",
+    "type": "VIDEO",
+    "duration": ""
+  },
+  {
     "title": "떠코야끼 왔어~😎",
     "url": "https://www.youtube.com/watch?v=woiNtJnIVrI",
     "year": "2026",
