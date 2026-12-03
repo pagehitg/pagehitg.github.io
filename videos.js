@@ -7,9 +7,9 @@ const videos = [
     "member": "ALL",
     "channel": "HITGS (힛지스)",
     "date": "2026-12-03",
-    "duration": "",
+    "duration": "1:56:00",
     "type": "VIDEO",
-    "isLive": false
+    "isLive": true
   },
   {
     "title": "안녕하세요 09즈 입니당~☁️🤍",
