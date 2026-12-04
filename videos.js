@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "오목조목 생긴 이유🐣 #HITGS #힛지스",
+    "url": "https://www.youtube.com/watch?v=dP6bA9bXMng",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-04",
+    "duration": "0:47",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "힛지스가 또 부산에 왔어요! 🌊",
     "url": "https://www.youtube.com/watch?v=Y2EVIyIKNf4",
     "year": "2026",
