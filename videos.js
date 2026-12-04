@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "힛지스가 또 부산에 왔어요! 🌊",
+    "url": "https://www.youtube.com/watch?v=Y2EVIyIKNf4",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-04",
+    "duration": "11:11",
+    "type": "VIDEO",
+    "isLive": false
+  },
+  {
     "title": "안녕하세요 09즈 입니당~☁️🤍",
     "url": "https://www.youtube.com/watch?v=fq6od0WyiZw",
     "year": "2026",
