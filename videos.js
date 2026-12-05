@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "바다 앞에서 추는 BRB😘 #HITGS #힛지스",
+    "url": "https://www.youtube.com/watch?v=BV7VmUjZVA4",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-05",
+    "duration": "0:56",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "오목조목 생긴 이유🐣 #HITGS #힛지스",
     "url": "https://www.youtube.com/watch?v=dP6bA9bXMng",
     "year": "2026",
