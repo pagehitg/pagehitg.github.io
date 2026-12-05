@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "오늘은 이유랑 노는 날 ♥",
+    "url": "https://www.youtube.com/watch?v=vgH6DLsdkzM",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-05",
+    "duration": "",
+    "type": "VIDEO",
+    "isLive": false
+  },
+  {
     "title": "𝕃.𝕆.𝕍.𝔼❄️🤍 #HITGS #힛지스 #SEOHEE #HYERIN",
     "url": "https://www.youtube.com/watch?v=H-db6snpwzE",
     "year": "2026",
