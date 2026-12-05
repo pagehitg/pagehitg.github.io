@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "𝕃.𝕆.𝕍.𝔼❄️🤍 #HITGS #힛지스 #SEOHEE #HYERIN",
+    "url": "https://www.youtube.com/watch?v=H-db6snpwzE",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-05",
+    "duration": "0:24",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "바다 앞에서 추는 BRB😘 #HITGS #힛지스",
     "url": "https://www.youtube.com/watch?v=BV7VmUjZVA4",
     "year": "2026",
