@@ -7,9 +7,9 @@ const videos = [
     "member": "ALL",
     "channel": "HITGS (힛지스)",
     "date": "2026-12-05",
-    "duration": "",
+    "duration": "3:01:40",
     "type": "VIDEO",
-    "isLive": false
+    "isLive": true
   },
   {
     "title": "𝕃.𝕆.𝕍.𝔼❄️🤍 #HITGS #힛지스 #SEOHEE #HYERIN",
