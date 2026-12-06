@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "정말 바라는 거 없어요‧₊˚♡ #HITGS #힛지스 #VV #비비",
+    "url": "https://www.youtube.com/watch?v=daxOwOnmME4",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-06",
+    "duration": "0:42",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "오늘은 이유랑 노는 날 ♥",
     "url": "https://www.youtube.com/watch?v=vgH6DLsdkzM",
     "year": "2026",
