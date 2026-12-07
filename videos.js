@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "빠져들지 Do you? #HITGS #힛지스 #SEOJIN #서진",
+    "url": "https://www.youtube.com/watch?v=LuIlhFTFDxE",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-07",
+    "duration": "0:26",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "정말 바라는 거 없어요‧₊˚♡ #HITGS #힛지스 #VV #비비",
     "url": "https://www.youtube.com/watch?v=daxOwOnmME4",
     "year": "2026",
