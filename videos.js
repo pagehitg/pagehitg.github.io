@@ -72,7 +72,7 @@ const videos = [
     "isLive": false
   },
   {
-    "title": "힛지스가 또 부산에 왔어요! 🌊",
+    "title": "[Hit-log] 힛지스가 또 부산에 왔어요! 🌊",
     "url": "https://www.youtube.com/watch?v=Y2EVIyIKNf4",
     "year": "2026",
     "category": "OFFICIAL",

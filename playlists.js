@@ -72,8 +72,8 @@ const playlists = [
   {
     "title": "Hit-log🥝",
     "url": "https://www.youtube.com/playlist?list=PLa4XrzOtSufm5UJjXNS96dASmkHFtJ5v2",
-    "thumbnail": "https://i.ytimg.com/vi/cm4b0zJNql0/hqdefault.jpg",
-    "videoCount": 20,
+    "thumbnail": "https://i.ytimg.com/vi/Y2EVIyIKNf4/hqdefault.jpg",
+    "videoCount": 21,
     "date": "2025-05-29"
   },
   {
