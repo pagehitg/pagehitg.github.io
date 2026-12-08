@@ -94,7 +94,7 @@ const playlists = [
     "title": "HITGS BEHIND🍓",
     "url": "https://www.youtube.com/playlist?list=PLa4XrzOtSufnCM8bmu-WqXR8loxo_0mBp",
     "thumbnail": "https://i.ytimg.com/vi/cavBngYPQnE/hqdefault.jpg",
-    "videoCount": 31,
+    "videoCount": 33,
     "date": "2025-05-14"
   },
   {
