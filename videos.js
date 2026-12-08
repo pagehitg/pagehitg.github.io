@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "너와 난 사쿠란보🍒 #HITGS #힛지스 #SEOHEE #서희",
+    "url": "https://www.youtube.com/watch?v=esgH0tKRktc",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-08",
+    "duration": "0:25",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "빠져들지 Do you? #HITGS #힛지스 #SEOJIN #서진",
     "url": "https://www.youtube.com/watch?v=LuIlhFTFDxE",
     "year": "2026",
