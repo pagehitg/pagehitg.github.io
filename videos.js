@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "𝗛𝗔𝗣𝗣𝗬 ⒽⓎⒺⓇⒾⓃ 𝗗𝗔𝗬⋆｡˚ ☁︎",
+    "url": "https://www.youtube.com/watch?v=HfWVN1v0EWw",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-10",
+    "duration": "45:20",
+    "type": "VIDEO",
+    "isLive": true
+  },
+  {
     "title": "𝗛𝗔𝗣𝗣𝗬 ⒽⓎⒺⓇⒾⓃ 𝗗𝗔𝗬⋆｡˚ ☁︎  #HITGS #힛지스 #HYERIN #혜린 #HAPPY_HYERIN_DAY",
     "url": "https://www.youtube.com/watch?v=fvVlBy52LuQ",
     "year": "2026",
@@ -10,18 +22,6 @@ const videos = [
     "duration": "0:09",
     "type": "SHORTS",
     "isLive": false
-  },
-  {
-    "title": "𝗛𝗔𝗣𝗣𝗬 ⒽⓎⒺⓇⒾⓃ 𝗗𝗔𝗬⋆｡˚ ☁︎",
-    "url": "https://www.youtube.com/watch?v=HfWVN1v0EWw",
-    "year": "2026",
-    "category": "OFFICIAL",
-    "member": "ALL",
-    "channel": "HITGS (힛지스)",
-    "date": "2026-12-10",
-    "duration": "45:12",
-    "type": "VIDEO",
-    "isLive": true
   },
   {
     "title": "오늘은 혜린이의 생일! #HITGS #힛지스 #HYERIN #혜린",
