@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "오늘은 혜린이의 생일! #HITGS #힛지스 #HYERIN #혜린",
+    "url": "https://www.youtube.com/watch?v=PwCTUqvDWSs",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-10",
+    "duration": "0:55",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "너와 난 사쿠란보🍒 #HITGS #힛지스 #SEOHEE #서희",
     "url": "https://www.youtube.com/watch?v=esgH0tKRktc",
     "year": "2026",
