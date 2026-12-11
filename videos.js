@@ -1,5 +1,29 @@
 const videos = [
   {
+    "title": "연기 천재 비비 #HITGS #힛지스",
+    "url": "https://www.youtube.com/watch?v=cdE2qIPW9_g",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-11",
+    "duration": "0:43",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
+    "title": "PAGE 2: Growing Up🙋‍♀️ | 3rd FAN CONCERT Behind",
+    "url": "https://www.youtube.com/watch?v=x7Mfhd657Yo",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-11",
+    "duration": "28:09",
+    "type": "VIDEO",
+    "isLive": false
+  },
+  {
     "title": "ɪ ᴅᴏɴ'ᴛ ᴋɴᴏᴡ.. #HITGS #힛지스 #VV #비비",
     "url": "https://www.youtube.com/watch?v=mCOzhRamoow",
     "year": "2026",
