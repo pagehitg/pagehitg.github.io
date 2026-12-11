@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "ɪ ᴅᴏɴ'ᴛ ᴋɴᴏᴡ.. #HITGS #힛지스 #VV #비비",
+    "url": "https://www.youtube.com/watch?v=mCOzhRamoow",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-11",
+    "duration": "0:20",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "𝗛𝗔𝗣𝗣𝗬 ⒽⓎⒺⓇⒾⓃ 𝗗𝗔𝗬⋆｡˚ ☁︎",
     "url": "https://www.youtube.com/watch?v=HfWVN1v0EWw",
     "year": "2026",
