@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "모든게 완벽한 그녀 #HITGS #힛지스",
+    "url": "https://www.youtube.com/watch?v=AKD9nRbUKGo",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-12",
+    "duration": "0:40",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "연기 천재 비비 #HITGS #힛지스",
     "url": "https://www.youtube.com/watch?v=cdE2qIPW9_g",
     "year": "2026",
