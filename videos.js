@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "흥!(｡•̀ - •́｡) #HITGS #힛지스 #SEOHEE #HYERIN",
+    "url": "https://www.youtube.com/watch?v=-n5D9XUsfJ4",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-12",
+    "duration": "0:12",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "모든게 완벽한 그녀 #HITGS #힛지스",
     "url": "https://www.youtube.com/watch?v=AKD9nRbUKGo",
     "year": "2026",
