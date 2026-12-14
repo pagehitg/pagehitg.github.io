@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "요즘 너 ✯로야..  #HITGS #힛지스 #SEOJIN #서진",
+    "url": "https://www.youtube.com/watch?v=bCsVrfBKV58",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-14",
+    "duration": "0:13",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "안녕하세요 서희입니다~💜🩷",
     "url": "https://www.youtube.com/watch?v=3S_ucc9pUf0",
     "year": "2026",
