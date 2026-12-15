@@ -1,5 +1,29 @@
 const videos = [
   {
+    "title": "𝖪𝗂𝗌𝗌 𝗆𝗒 𝗌𝗈𝗎𝗅❤️ #HITGS #힛지스 #IYOO #이유",
+    "url": "https://www.youtube.com/watch?v=lpD5TxuuNrw",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-15",
+    "duration": "0:17",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
+    "title": "아이유 팬키트가 왔어요.MOV",
+    "url": "https://www.youtube.com/watch?v=7vrCxiC5AUY",
+    "year": "2026",
+    "category": "FANTUBE",
+    "member": "ALL",
+    "channel": "혜린이좋아하겠습니다",
+    "channelAvatar": "https://yt3.ggpht.com/1-vyeShn5BL9mYNjl8UaO9N6v8bx2S5Eq2iioErCr_nrt4C8UjrpYrxcalxCrMCG1yJd8ArzCQ=s800-c-k-c0x00ffffff-no-rj",
+    "date": "2026-12-15",
+    "type": "VIDEO",
+    "duration": ""
+  },
+  {
     "title": "요즘 너 ✯로야..  #HITGS #힛지스 #SEOJIN #서진",
     "url": "https://www.youtube.com/watch?v=bCsVrfBKV58",
     "year": "2026",
