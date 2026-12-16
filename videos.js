@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "서지니랑 첫눈 기다리기❄️",
+    "url": "https://www.youtube.com/watch?v=KbuurqqsKfU",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-16",
+    "duration": "",
+    "type": "VIDEO",
+    "isLive": false
+  },
+  {
     "title": "👉👈👆👇 #HITGS #힛지스 #VV #SEOJIN",
     "url": "https://www.youtube.com/watch?v=WVV6UABJ4jo",
     "year": "2026",
