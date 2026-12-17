@@ -1,5 +1,29 @@
 const videos = [
   {
+    "title": "힛지스와 함께 힐링~🥰 #HIGTS #힛지스",
+    "url": "https://www.youtube.com/watch?v=wM9AP5M4Xf8",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-17",
+    "duration": "0:56",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
+    "title": "もしもし♡ #HITGS #힛지스 #IYOO #이유",
+    "url": "https://www.youtube.com/watch?v=m9PmutcumY0",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-17",
+    "duration": "0:14",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "서지니랑 첫눈 기다리기❄️",
     "url": "https://www.youtube.com/watch?v=KbuurqqsKfU",
     "year": "2026",
