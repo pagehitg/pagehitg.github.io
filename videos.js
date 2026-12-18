@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "참치 김밥 스팸 김밥 그리고 혜린이 #HITGS #힛지스 #HYERIN #혜린 #SEOHEE #서희",
+    "url": "https://www.youtube.com/watch?v=FlCDFE9N6Xw",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-18",
+    "duration": "0:33",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "[H-ZIP]자기전에 보세요| 09즈 비하인드 대방출",
     "url": "https://www.youtube.com/watch?v=Z1GqyQQ_nOs",
     "year": "2026",
