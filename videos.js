@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "[H-ZIP]자기전에 보세요| 09즈 비하인드 대방출",
+    "url": "https://www.youtube.com/watch?v=Z1GqyQQ_nOs",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-18",
+    "duration": "56:41",
+    "type": "VIDEO",
+    "isLive": false
+  },
+  {
     "title": "힛지스와 함께 힐링~🥰 #HIGTS #힛지스",
     "url": "https://www.youtube.com/watch?v=wM9AP5M4Xf8",
     "year": "2026",
