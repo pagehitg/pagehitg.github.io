@@ -1,5 +1,29 @@
 const videos = [
   {
+    "title": "#RainTree みお님을 Copy ᯓ★ @RainTree_RT #HITGS #힛지스 #IYOO #이유 ​⁠",
+    "url": "https://www.youtube.com/watch?v=YZ2q2EDDB1c",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-20",
+    "duration": "0:24",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
+    "title": "#RainTree ことり님을 Copy🤍🖤 @RainTree_RT #HITGS #힛지스 #HYERIN #혜린 ​⁠",
+    "url": "https://www.youtube.com/watch?v=l8xjocPB2FE",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-20",
+    "duration": "0:24",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "𝗜𝗡𝗦𝗜𝗗𝗘 𝟮𝟬𝟮𝟲 𝗛:𝗢𝗡𝗘 𝗖𝗢𝗡𝗖𝗘𝗥𝗧 𝘿-𝟴 #HITGS #힛지스 #HONECONCERT",
     "url": "https://www.youtube.com/watch?v=6eqW2nt5SSg",
     "year": "2026",
