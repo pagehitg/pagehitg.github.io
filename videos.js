@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "𝑊𝑒 𝑓𝑒𝑒𝑙 𝑙𝑖𝑘𝑒 #HITGS #힛지스 #SEOJIN #SEOHEE",
+    "url": "https://www.youtube.com/watch?v=9fFF_GCphC0",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-21",
+    "duration": "0:15",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "#RainTree みお님을 Copy ᯓ★ @RainTree_RT #HITGS #힛지스 #IYOO #이유 ​⁠",
     "url": "https://www.youtube.com/watch?v=YZ2q2EDDB1c",
     "year": "2026",
