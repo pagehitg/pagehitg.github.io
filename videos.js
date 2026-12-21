@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "12월 27일 많관부ദ്ദി★ #HITGS #힛지스 #VV #SEOJIN #HONECONCERT",
+    "url": "https://www.youtube.com/watch?v=RYVI8uUZJvk",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-21",
+    "duration": "0:07",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "𝑊𝑒 𝑓𝑒𝑒𝑙 𝑙𝑖𝑘𝑒 #HITGS #힛지스 #SEOJIN #SEOHEE",
     "url": "https://www.youtube.com/watch?v=9fFF_GCphC0",
     "year": "2026",
