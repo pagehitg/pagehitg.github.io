@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "HITGS with RainTree 💛🩵 #HITGS #힛지스 #RainTree @RainTree_RT",
+    "url": "https://www.youtube.com/watch?v=k1l4N4yMfkU",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-22",
+    "duration": "0:58",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "12월 27일 많관부ദ്ദി★ #HITGS #힛지스 #VV #SEOJIN #HONECONCERT",
     "url": "https://www.youtube.com/watch?v=RYVI8uUZJvk",
     "year": "2026",
