@@ -1,5 +1,29 @@
 const videos = [
   {
+    "title": "예쁜이는 뒤를 돌아봅니다💙꒱ #HITGS #힛지스 #SEOJIN #서진",
+    "url": "https://www.youtube.com/watch?v=7ElyVDeniOk",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-22",
+    "duration": "0:11",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
+    "title": "𝙼𝚢 𝑠𝑤𝑒𝑒𝑡𝑖𝑒 ⋆ ˚｡⋆୨୧˚ #HITGS #힛지스 #HYERIN #혜린",
+    "url": "https://www.youtube.com/watch?v=n9xRGPoVBk0",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-22",
+    "duration": "0:14",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "HITGS with RainTree 💛🩵 #HITGS #힛지스 #RainTree @RainTree_RT",
     "url": "https://www.youtube.com/watch?v=k1l4N4yMfkU",
     "year": "2026",
@@ -10,6 +34,18 @@ const videos = [
     "duration": "0:58",
     "type": "SHORTS",
     "isLive": false
+  },
+  {
+    "title": "🖤 혜린이가 팬들을 대하려는 마음가짐",
+    "url": "https://www.youtube.com/watch?v=Us1QDu_45gY",
+    "year": "2026",
+    "category": "FANTUBE",
+    "member": "ALL",
+    "channel": "혜린이좋아하겠습니다",
+    "channelAvatar": "https://yt3.ggpht.com/1-vyeShn5BL9mYNjl8UaO9N6v8bx2S5Eq2iioErCr_nrt4C8UjrpYrxcalxCrMCG1yJd8ArzCQ=s800-c-k-c0x00ffffff-no-rj",
+    "date": "2026-12-22",
+    "type": "VIDEO",
+    "duration": ""
   },
   {
     "title": "12월 27일 많관부ദ്ദി★ #HITGS #힛지스 #VV #SEOJIN #HONECONCERT",
@@ -2638,18 +2674,6 @@ const videos = [
     "duration": "1:30:58",
     "type": "VIDEO",
     "isLive": true
-  },
-  {
-    "title": "𝐇𝐈𝐓𝐆𝐒 𝐅𝐀𝐍 𝐂𝐎𝐍𝐂𝐄𝐑𝐓 𝐢𝐧 𝐎𝐒𝐀𝐊𝐀 𝖣𝖠𝖸 3💛 #HITGS #힛지스 #Teenager #PAGE1",
-    "url": "https://www.youtube.com/watch?v=O-GHnnEiAg4",
-    "year": "2026",
-    "category": "OFFICIAL",
-    "member": "ALL",
-    "channel": "HITGS (힛지스)",
-    "date": "2026-09-13",
-    "duration": "2:51",
-    "type": "SHORTS",
-    "isLive": false
   },
   {
     "title": "5人の少女 in OSAKA🛝 #HITGS #힛지스",
