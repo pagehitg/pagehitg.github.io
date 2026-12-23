@@ -1,5 +1,29 @@
 const videos = [
   {
+    "title": "H:ONE 만날 날까지 D-4! #HITGS #힛지스 #HONECONCERT",
+    "url": "https://www.youtube.com/watch?v=vuu8snJmTBk",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-23",
+    "duration": "0:17",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
+    "title": "온 세상이 다 ⓨⓞⓤ ⓐⓝⓓ ⓨⓞⓤ ⓐⓝⓓ ˗ˋ꒰♥꒱ˊ˗ #HITGS #힛지스 #IYOO #이유",
+    "url": "https://www.youtube.com/watch?v=Ej6Tuz7dHg4",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-23",
+    "duration": "0:34",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "ᴅᴏɴ'ᴛ sᴛᴏᴘ! #HITGS #힛지스 #VV #비비",
     "url": "https://www.youtube.com/watch?v=C2hb8j7QmdU",
     "year": "2026",
