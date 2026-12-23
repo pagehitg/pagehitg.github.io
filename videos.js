@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "ᴅᴏɴ'ᴛ sᴛᴏᴘ! #HITGS #힛지스 #VV #비비",
+    "url": "https://www.youtube.com/watch?v=C2hb8j7QmdU",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-23",
+    "duration": "0:25",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "예쁜이는 뒤를 돌아봅니다💙꒱ #HITGS #힛지스 #SEOJIN #서진",
     "url": "https://www.youtube.com/watch?v=7ElyVDeniOk",
     "year": "2026",
