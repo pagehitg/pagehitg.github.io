@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "ᴀʟʟ ɪ ᴡᴀɴᴛ ꜰᴏʀ 𝔠𝔥𝔯𝔦𝔰𝔱𝔪𝔞𝔰 ɪꜱ..🖤 #HITGS #힛지스 #SEOJIN #서진",
+    "url": "https://www.youtube.com/watch?v=EzY6IGdLbBg",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-24",
+    "duration": "0:17",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "H:ONE 만날 날까지 D-4! #HITGS #힛지스 #HONECONCERT",
     "url": "https://www.youtube.com/watch?v=vuu8snJmTBk",
     "year": "2026",
