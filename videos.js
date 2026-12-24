@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "𝖩𝗂𝗇𝗀𝖾𝗅 𝖡𝖾𝗅𝗅 𝖱𝗈𝖼𝗄🔔 #HITGS #힛지스 #SEOHEE #서희",
+    "url": "https://www.youtube.com/watch?v=ORfHKv-TPi8",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-24",
+    "duration": "0:18",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "ᴀʟʟ ɪ ᴡᴀɴᴛ ꜰᴏʀ 𝔠𝔥𝔯𝔦𝔰𝔱𝔪𝔞𝔰 ɪꜱ..🖤 #HITGS #힛지스 #SEOJIN #서진",
     "url": "https://www.youtube.com/watch?v=EzY6IGdLbBg",
     "year": "2026",
