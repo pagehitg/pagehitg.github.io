@@ -1,5 +1,29 @@
 const videos = [
   {
+    "title": "ℍ𝕀𝕋𝔾𝕊 ℂℍℝ𝕀𝕊𝕋𝕄𝔸𝕊✩ᔦᔧ",
+    "url": "https://www.youtube.com/watch?v=GrB2lJNF0sI",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-25",
+    "duration": "54:20",
+    "type": "VIDEO",
+    "isLive": true
+  },
+  {
+    "title": "ℍ𝕀𝕋𝔾𝕊 ℂℍℝ𝕀𝕊𝕋𝕄𝔸𝕊✩ᔦᔧ",
+    "url": "https://www.youtube.com/watch?v=1rExr0GacNY",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-25",
+    "duration": "6:11",
+    "type": "VIDEO",
+    "isLive": true
+  },
+  {
     "title": "𝖩𝗂𝗇𝗀𝖾𝗅 𝖡𝖾𝗅𝗅 𝖱𝗈𝖼𝗄🔔 #HITGS #힛지스 #SEOHEE #서희",
     "url": "https://www.youtube.com/watch?v=ORfHKv-TPi8",
     "year": "2026",
