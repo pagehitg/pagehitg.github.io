@@ -7,7 +7,7 @@ const videos = [
     "member": "ALL",
     "channel": "HITGS (힛지스)",
     "date": "2026-12-25",
-    "duration": "54:20",
+    "duration": "54:25",
     "type": "VIDEO",
     "isLive": true
   },
