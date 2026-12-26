@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "크리스마스🎄 #HITGS #힛지스 #SEOHEE #HYERIN",
+    "url": "https://www.youtube.com/watch?v=2a5ejn4OpxU",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-26",
+    "duration": "0:33",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "ℍ𝕀𝕋𝔾𝕊 ℂℍℝ𝕀𝕊𝕋𝕄𝔸𝕊✩ᔦᔧ",
     "url": "https://www.youtube.com/watch?v=GrB2lJNF0sI",
     "year": "2026",
