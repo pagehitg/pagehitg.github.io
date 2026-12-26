@@ -1,5 +1,29 @@
 const videos = [
   {
+    "title": "All I want for Christmas is…..YOUUUU🎁 #HITGS #힛지스 #SEOJIN #서진",
+    "url": "https://www.youtube.com/watch?v=GSIwWedc65I",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-26",
+    "duration": "0:13",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
+    "title": "Midnight Christmas❤️ #HITGS #힛지스#IYOO #이유",
+    "url": "https://www.youtube.com/watch?v=01ikNkLPpvE",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-26",
+    "duration": "0:17",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "크리스마스🎄 #HITGS #힛지스 #SEOHEE #HYERIN",
     "url": "https://www.youtube.com/watch?v=2a5ejn4OpxU",
     "year": "2026",
