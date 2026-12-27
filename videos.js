@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "첫 단콘 뒤풀이 들어왕~!!🐰🐶",
+    "url": "https://www.youtube.com/watch?v=Hny9OEHZEoA",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-27",
+    "duration": "1:12:46",
+    "type": "VIDEO",
+    "isLive": true
+  },
+  {
     "title": "All I want for Christmas is…..YOUUUU🎁 #HITGS #힛지스 #SEOJIN #서진",
     "url": "https://www.youtube.com/watch?v=GSIwWedc65I",
     "year": "2026",
