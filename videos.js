@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "𝐼'𝑚 𝑗𝑢𝑠𝑡 𝑔𝑟𝑒𝑒𝑑𝑦 ♡𓆪 #HITGS #힛지스 #HYERIN #혜린",
+    "url": "https://www.youtube.com/watch?v=dsbv49WdvvI",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-28",
+    "duration": "0:15",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "첫 단콘 뒤풀이 들어왕~!!🐰🐶",
     "url": "https://www.youtube.com/watch?v=Hny9OEHZEoA",
     "year": "2026",
