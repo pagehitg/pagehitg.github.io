@@ -1,5 +1,29 @@
 const videos = [
   {
+    "title": "𝗧𝗼𝘂𝗰𝗵 𝗺𝘆 𝗯𝗼𝗱𝘆 🩵=͟͟͞͞  #HITGS #힛지스 #SEOJIN #서진",
+    "url": "https://www.youtube.com/watch?v=amkzEr5oh6Y",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-28",
+    "duration": "0:23",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
+    "title": "𝗅𝗈𝗏𝖾 𝗆𝖾𝖾𝖾🖤 #HITGS #힛지스 #SEOHEE #서희",
+    "url": "https://www.youtube.com/watch?v=-RV2ky4hfFs",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-28",
+    "duration": "0:21",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "𝐼'𝑚 𝑗𝑢𝑠𝑡 𝑔𝑟𝑒𝑒𝑑𝑦 ♡𓆪 #HITGS #힛지스 #HYERIN #혜린",
     "url": "https://www.youtube.com/watch?v=dsbv49WdvvI",
     "year": "2026",
