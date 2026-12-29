@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "너만 생각하면 미치겠어❄️ #HITGS #힛지스 #SEOJIN #서진",
+    "url": "https://www.youtube.com/watch?v=P_5xaCyBwv8",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-29",
+    "duration": "0:22",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "𝙎𝙥𝙞𝙣 🔙 #HITGS #힛지스 #SEOJIN #서진",
     "url": "https://www.youtube.com/watch?v=KuYWAb7jtZ4",
     "year": "2026",
