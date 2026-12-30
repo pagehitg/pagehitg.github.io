@@ -1,5 +1,29 @@
 const videos = [
   {
+    "title": "𝖳𝖾𝗅𝗅 𝗆𝖾 𝗐𝗁𝗒𝗒𝗒🦁💙 #HITGS #힛지스 #VV #SEOJIN",
+    "url": "https://www.youtube.com/watch?v=EOxZ0WyB4YE",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-30",
+    "duration": "0:31",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
+    "title": "널 갖고 말거야 두고봐❤️‍🔥 #HITGS #힛지스",
+    "url": "https://www.youtube.com/watch?v=jku1qqGl1pg",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-30",
+    "duration": "0:14",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "너만 생각하면 미치겠어❄️ #HITGS #힛지스 #SEOJIN #서진",
     "url": "https://www.youtube.com/watch?v=P_5xaCyBwv8",
     "year": "2026",
