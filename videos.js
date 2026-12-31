@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "Bo Peep Bo Peep🐾 #HITGS #힛지스 #VV #HYERIN",
+    "url": "https://www.youtube.com/watch?v=2n6mIqE7Q1I",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-31",
+    "duration": "0:17",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "いまなんじ🕖❓ #HITGS #힛지스 #SEOHEE #서희",
     "url": "https://www.youtube.com/watch?v=haRZPMBXz2I",
     "year": "2026",
