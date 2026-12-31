@@ -1,5 +1,17 @@
 const videos = [
   {
+    "title": "いまなんじ🕖❓ #HITGS #힛지스 #SEOHEE #서희",
+    "url": "https://www.youtube.com/watch?v=haRZPMBXz2I",
+    "year": "2026",
+    "category": "OFFICIAL",
+    "member": "ALL",
+    "channel": "HITGS (힛지스)",
+    "date": "2026-12-31",
+    "duration": "0:12",
+    "type": "SHORTS",
+    "isLive": false
+  },
+  {
     "title": "𝖳𝖾𝗅𝗅 𝗆𝖾 𝗐𝗁𝗒𝗒𝗒🦁💙 #HITGS #힛지스 #VV #SEOJIN",
     "url": "https://www.youtube.com/watch?v=EOxZ0WyB4YE",
     "year": "2026",
